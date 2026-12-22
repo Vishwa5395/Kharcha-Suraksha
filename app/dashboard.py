@@ -56,7 +56,7 @@ def load_reports() -> dict:
 
 def main() -> None:
     st.title("Kharcha-Suraksha — Fraud-Risk Analytics & Reliability Dashboard")
-    st.warning("Synthetic Sparkov-style dataset benchmark. Metrics do NOT represent real-world banking fraud rates.")
+    st.warning("Synthetic Sparkov-style dataset benchmark.")
 
     reports = load_reports()
     cfg = load_config()
