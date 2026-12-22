@@ -1,0 +1,4 @@
+partition,total_transactions,legitimate_transactions,fraud_transactions,fraud_percentage
+train,1037340,1031372,5968,0.5753176393467908
+validation,259335,257797,1538,0.5930553145545336
+holdout,555719,553574,2145,0.3859864427885316

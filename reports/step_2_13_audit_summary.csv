@@ -1,0 +1,18 @@
+check,result
+training_rows,1296675
+testing_rows,555719
+training_invalid_timestamps,0
+testing_invalid_timestamps,0
+training_ordering_violations,0
+testing_ordering_violations,0
+same_feature_schema,"[ True  True  True  True  True  True  True  True  True  True  True  True
+  True  True  True  True  True  True  True  True  True  True  True  True
+  True  True  True  True  True  True  True  True  True  True  True  True
+  True  True  True  True  True  True  True  True  True  True  True  True
+  True  True  True  True  True  True  True  True  True  True  True  True
+  True  True  True  True  True  True]"
+train_precedes_test,True
+training_infinite_values,0
+testing_infinite_values,0
+training_rolling_count_violations,0
+testing_rolling_count_violations,0

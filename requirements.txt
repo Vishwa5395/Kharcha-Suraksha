@@ -1,0 +1,17 @@
+# Core data processing & numerical stack
+numpy>=2.0
+pandas>=2.2
+scipy>=1.14
+PyYAML>=6.0
+psutil>=6.0
+
+# Machine learning & persistence
+scikit-learn==1.10.0
+joblib>=1.4
+
+# Visualization
+matplotlib>=3.9
+seaborn>=0.13
+
+# Analyst dashboard (Streamlit Community Cloud)
+streamlit>=1.40

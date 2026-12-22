@@ -1,0 +1,80 @@
+project:
+  name: Kharcha-Suraksha
+  random_seed: 42
+  target_col: is_fraud
+  time_col: trans_date_trans_time
+  chunksize: 25000
+
+paths:
+  raw_train: data/raw/fraudTrain.csv
+  raw_test: data/raw/fraudTest.csv
+  rolling_train: data/processed/fraudTrain_features_rolling.csv
+  rolling_test: data/processed/fraudTest_features_rolling.csv
+  model_ready_dir: data/processed/model_ready
+  preprocessed_dir: data/processed/model_ready/preprocessed
+  train_preprocessed: data/processed/model_ready/preprocessed/fraudTrain_model_train_preprocessed.csv
+  val_preprocessed: data/processed/model_ready/preprocessed/fraudTrain_model_validation_preprocessed.csv
+  holdout_preprocessed: data/processed/model_ready/preprocessed/fraudTest_model_holdout_preprocessed.csv
+  feature_schema: data/processed/model_ready/model_feature_schema.json
+  preprocessing_artifacts: data/processed/model_ready/preprocessed/preprocessing_artifacts.joblib
+  preprocessing_manifest: data/processed/model_ready/preprocessed/preprocessing_manifest.json
+  models_dir: models
+  reports_dir: reports
+  figures_dir: reports/figures
+
+resources:
+  disk_safety_reserve_gb: 10.0
+  min_available_ram_gb: 0.4
+
+models:
+  dummy:
+    strategy: most_frequent
+  logistic_regression:
+    C: 0.1
+    max_iter: 300
+    solver: lbfgs
+    class_weight: balanced
+    clip_abs: 20.0
+  sgd_logistic:
+    alpha: 0.0001
+    max_iter: 10
+    class_weight: balanced
+    clip_abs: 20.0
+  decision_tree:
+    max_depth: 10
+    min_samples_leaf: 50
+    class_weight: balanced
+  random_forest:
+    n_estimators: 100
+    max_depth: 14
+    min_samples_leaf: 20
+    max_samples: 0.4
+    max_features: sqrt
+    class_weight: balanced_subsample
+    n_jobs: 2
+  hist_gradient_boosting:
+    max_iter: 200
+    learning_rate: 0.08
+    max_leaf_nodes: 31
+    max_depth: 8
+    min_samples_leaf: 50
+    l2_regularization: 1.0
+    class_weight: balanced
+    early_stopping: true
+    validation_fraction: 0.1
+    n_iter_no_change: 15
+  hist_gradient_boosting_unweighted:
+    max_iter: 200
+    learning_rate: 0.08
+    max_leaf_nodes: 31
+    max_depth: 8
+    min_samples_leaf: 50
+    l2_regularization: 1.0
+    class_weight: null
+    early_stopping: true
+    validation_fraction: 0.1
+    n_iter_no_change: 15
+
+risk_tiers:
+  low_max: 0.30
+  medium_max: 0.70

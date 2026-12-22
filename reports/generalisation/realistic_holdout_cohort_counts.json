@@ -1,0 +1,8 @@
+{
+  "holdout_cold_start_rows": 80,
+  "holdout_cold_start_fraud": 80,
+  "holdout_cold_start_legit": 0,
+  "holdout_cold_start_unique_cards": 16,
+  "holdout_first_observed_fraud": 218,
+  "holdout_subsequent_fraud": 1927
+}

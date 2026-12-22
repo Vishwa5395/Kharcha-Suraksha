@@ -1,0 +1,4 @@
+file,rows,missing_feature_values,infinite_feature_values,fraud_count,legitimate_count,target_values,partition
+fraudTrain_model_train_preprocessed.csv,1037340,0,0,5968,1031372,"[0, 1]",train
+fraudTrain_model_validation_preprocessed.csv,259335,0,0,1538,257797,"[0, 1]",validation
+fraudTest_model_holdout_preprocessed.csv,555719,0,0,2145,553574,"[0, 1]",holdout

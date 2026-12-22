@@ -1,0 +1,178 @@
+[
+  {
+    "case_type": "True Positive (Highest-risk Fraud)",
+    "val_row_index": 146593,
+    "actual_label": 1,
+    "fraud_probability": 1.0,
+    "predicted_label": 1,
+    "top_contributing_signals": [
+      {
+        "feature": "amt",
+        "business_label": "Transaction Amount ($)",
+        "scaled_value": 13.177,
+        "perm_weight": 0.0841,
+        "abs_impact_proxy": 1.1078
+      },
+      {
+        "feature": "merchant_amount_deviation",
+        "business_label": "Amount Minus Merchant Avg ($)",
+        "scaled_value": 14.538,
+        "perm_weight": 0.0087,
+        "abs_impact_proxy": 0.1266
+      },
+      {
+        "feature": "customer_prev5_amt_mean",
+        "business_label": "Customer Prev-5 Mean Amount ($)",
+        "scaled_value": 10.434,
+        "perm_weight": 0.0051,
+        "abs_impact_proxy": 0.0535
+      },
+      {
+        "feature": "customer_prev5_amt_max",
+        "business_label": "Customer Prev-5 Max Amount ($)",
+        "scaled_value": 6.567,
+        "perm_weight": 0.0052,
+        "abs_impact_proxy": 0.0338
+      },
+      {
+        "feature": "merchant_amount_ratio",
+        "business_label": "Amount / Merchant Avg Ratio",
+        "scaled_value": 9.245,
+        "perm_weight": 0.0013,
+        "abs_impact_proxy": 0.0125
+      }
+    ]
+  },
+  {
+    "case_type": "False Positive (Flagged Legit)",
+    "val_row_index": 205515,
+    "actual_label": 0,
+    "fraud_probability": 0.9991,
+    "predicted_label": 1,
+    "top_contributing_signals": [
+      {
+        "feature": "amt",
+        "business_label": "Transaction Amount ($)",
+        "scaled_value": 11.555,
+        "perm_weight": 0.0841,
+        "abs_impact_proxy": 0.9715
+      },
+      {
+        "feature": "merchant_amount_deviation",
+        "business_label": "Amount Minus Merchant Avg ($)",
+        "scaled_value": 13.003,
+        "perm_weight": 0.0087,
+        "abs_impact_proxy": 0.1133
+      },
+      {
+        "feature": "customer_prev5_amt_max",
+        "business_label": "Customer Prev-5 Max Amount ($)",
+        "scaled_value": 8.382,
+        "perm_weight": 0.0052,
+        "abs_impact_proxy": 0.0432
+      },
+      {
+        "feature": "customer_prev5_amt_mean",
+        "business_label": "Customer Prev-5 Mean Amount ($)",
+        "scaled_value": 5.149,
+        "perm_weight": 0.0051,
+        "abs_impact_proxy": 0.0264
+      },
+      {
+        "feature": "merchant_amount_ratio",
+        "business_label": "Amount / Merchant Avg Ratio",
+        "scaled_value": 10.439,
+        "perm_weight": 0.0013,
+        "abs_impact_proxy": 0.0141
+      }
+    ]
+  },
+  {
+    "case_type": "False Negative (Missed Fraud)",
+    "val_row_index": 230670,
+    "actual_label": 1,
+    "fraud_probability": 0.0008,
+    "predicted_label": 0,
+    "top_contributing_signals": [
+      {
+        "feature": "amt",
+        "business_label": "Transaction Amount ($)",
+        "scaled_value": -0.533,
+        "perm_weight": 0.0841,
+        "abs_impact_proxy": 0.0448
+      },
+      {
+        "feature": "merchant_amount_deviation",
+        "business_label": "Amount Minus Merchant Avg ($)",
+        "scaled_value": -0.501,
+        "perm_weight": 0.0087,
+        "abs_impact_proxy": 0.0044
+      },
+      {
+        "feature": "customer_prev5_amt_mean",
+        "business_label": "Customer Prev-5 Mean Amount ($)",
+        "scaled_value": -0.718,
+        "perm_weight": 0.0051,
+        "abs_impact_proxy": 0.0037
+      },
+      {
+        "feature": "merchant_prior_std_amount",
+        "business_label": "Merchant Historical Spend Std ($)",
+        "scaled_value": 0.844,
+        "perm_weight": 0.0036,
+        "abs_impact_proxy": 0.003
+      },
+      {
+        "feature": "customer_prev5_amt_max",
+        "business_label": "Customer Prev-5 Max Amount ($)",
+        "scaled_value": -0.343,
+        "perm_weight": 0.0052,
+        "abs_impact_proxy": 0.0018
+      }
+    ]
+  },
+  {
+    "case_type": "True Negative (Typical Legit)",
+    "val_row_index": 164560,
+    "actual_label": 0,
+    "fraud_probability": 0.0,
+    "predicted_label": 0,
+    "top_contributing_signals": [
+      {
+        "feature": "amt",
+        "business_label": "Transaction Amount ($)",
+        "scaled_value": 4.231,
+        "perm_weight": 0.0841,
+        "abs_impact_proxy": 0.3557
+      },
+      {
+        "feature": "merchant_amount_deviation",
+        "business_label": "Amount Minus Merchant Avg ($)",
+        "scaled_value": 4.709,
+        "perm_weight": 0.0087,
+        "abs_impact_proxy": 0.041
+      },
+      {
+        "feature": "merchant_prior_std_amount",
+        "business_label": "Merchant Historical Spend Std ($)",
+        "scaled_value": 1.615,
+        "perm_weight": 0.0036,
+        "abs_impact_proxy": 0.0058
+      },
+      {
+        "feature": "merchant_amount_ratio",
+        "business_label": "Amount / Merchant Avg Ratio",
+        "scaled_value": 3.956,
+        "perm_weight": 0.0013,
+        "abs_impact_proxy": 0.0053
+      },
+      {
+        "feature": "customer_prev5_amt_mean",
+        "business_label": "Customer Prev-5 Mean Amount ($)",
+        "scaled_value": 0.561,
+        "perm_weight": 0.0051,
+        "abs_impact_proxy": 0.0029
+      }
+    ]
+  }
+]

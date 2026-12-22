@@ -1,0 +1,13 @@
+.venv/
+
+__pycache__/
+.ipynb_checkpoints/
+
+data/raw/*
+data/processed/*
+data/external/*
+
+models/val_probs/
+*.tmp
+.DS_Store
+Thumbs.db

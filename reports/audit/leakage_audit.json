@@ -1,0 +1,48 @@
+{
+  "forbidden_features_in_model_matrix": [],
+  "train_period": [
+    "2019-01-01 00:00:18",
+    "2020-03-06 07:15:17"
+  ],
+  "val_period": [
+    "2020-03-06 07:16:43",
+    "2020-06-21 12:13:37"
+  ],
+  "holdout_period": [
+    "2020-06-21 12:14:25",
+    "2020-12-31 23:59:34"
+  ],
+  "strict_temporal_order_train_lt_val_lt_holdout": true,
+  "train_val_ordering_violations": 0,
+  "holdout_ordering_violations": 0,
+  "train_negative_customer_hours": 0,
+  "train_negative_merchant_hours": 0,
+  "holdout_negative_customer_hours": 0,
+  "holdout_negative_merchant_hours": 0,
+  "first_tx_nonzero_prior_count": 0,
+  "first_tx_non_null_prior_avg": 0,
+  "self_or_prev5_leak_violations": 0,
+  "same_timestamp_diff_prior_count_groups": 0,
+  "duplicate_trans_num_train_file": 0,
+  "duplicate_trans_num_holdout_file": 0,
+  "duplicate_trans_num_cross_train_holdout": 0,
+  "near_dup_card_ts_merch_amt_train_file": 0,
+  "near_dup_card_ts_merch_amt_holdout_file": 0,
+  "unique_cards": {
+    "train": 964,
+    "val": 927,
+    "holdout": 924,
+    "val_in_train_pct": 97.95,
+    "holdout_in_train_pct": 98.27,
+    "holdout_only_cards": 16
+  },
+  "unique_merchants": {
+    "train": 693,
+    "val": 693,
+    "holdout": 693,
+    "val_in_train_pct": 100.0,
+    "holdout_in_train_pct": 100.0
+  },
+  "single_customer_audit_max_total_err": 0.0,
+  "single_customer_audit_card_count_rows": 8
+}

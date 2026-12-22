@@ -1,0 +1,42 @@
+{
+  "full_validation": {
+    "hist_gb_balanced": {
+      "brier": 0.001746,
+      "ece_10bin": 0.003728
+    },
+    "hist_gb_unweighted": {
+      "brier": 0.000614,
+      "ece_10bin": 0.000308
+    }
+  },
+  "temporal_cal_split_eval_half_val": {
+    "hist_gb_balanced_raw": {
+      "brier": 0.001737,
+      "ece_10bin": 0.003539
+    },
+    "hist_gb_balanced_platt": {
+      "brier": 0.000581,
+      "ece_10bin": 0.000267,
+      "pr_auc": 0.979545
+    },
+    "hist_gb_balanced_isotonic": {
+      "brier": 0.000587,
+      "ece_10bin": 0.000231,
+      "pr_auc": 0.975413
+    }
+  },
+  "hist_gb_balanced_score_range_reality": {
+    "[0.50, 0.90)": {
+      "count": 490,
+      "actual_fraud_rate": 0.0776
+    },
+    "[0.90, 0.95)": {
+      "count": 92,
+      "actual_fraud_rate": 0.4239
+    },
+    "[0.93, 1.00]": {
+      "count": 1543,
+      "actual_fraud_rate": 0.9391
+    }
+  }
+}

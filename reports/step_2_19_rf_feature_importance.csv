@@ -1,0 +1,85 @@
+feature,business_label,rf_gini_importance
+customer_prev5_amt_max,Customer Prev-5 Max Amount ($),0.15315064901983072
+amt_log1p,Log Transaction Amount,0.1260812691028736
+amt,Transaction Amount ($),0.0917252348348792
+merchant_amount_deviation,Amount Minus Merchant Avg ($),0.08520792241683046
+customer_prev5_amt_std,Customer Prev-5 Std Amount ($),0.06873695751304945
+customer_prev5_amt_mean,Customer Prev-5 Mean Amount ($),0.06625505310289909
+customer_amount_deviation,Amount Minus Customer Avg ($),0.05130692128002878
+customer_amt_minus_prev5_mean,Amount Minus Customer Prev-5 Mean ($),0.04553480930462142
+merchant_amount_ratio,Amount / Merchant Avg Ratio,0.04149097647143911
+customer_amount_ratio,Amount / Customer Avg Ratio,0.03249406742884875
+merchant_amt_vs_prev5_mean_ratio,Amount / Merchant Prev-5 Mean Ratio,0.02968970505041911
+merchant_amt_minus_prev5_mean,Amount Minus Merchant Prev-5 Mean ($),0.02592486985559679
+transaction_hour_cos,Hour of Day (cos cyclical),0.025581779175099184
+transaction_hour,Hour of Day (0-23),0.020001450464093913
+merchant_prior_std_amount,Merchant Historical Spend Std ($),0.019077934766719616
+customer_amt_vs_prev5_mean_ratio,Amount / Customer Prev-5 Mean Ratio,0.018674121128341506
+customer_prev5_amt_min,Customer Prev-5 Min Amount ($),0.010444257831458857
+transaction_hour_sin,Hour of Day (sin cyclical),0.008947525124967345
+merchant_prev5_amt_min,Merchant Prev-5 Min Amount ($),0.00799487193062643
+merchant_prior_avg_amount,Merchant Historical Avg Amount ($),0.007326686480179907
+customer_hours_since_last_activity,Hours Since Customer's Last Tx,0.005615605468104421
+merchant_prev5_amt_std,Merchant Prev-5 Std Amount ($),0.004818253063199481
+category__02,Category: gas_transport,0.0044125918649150385
+customer_prior_transaction_count,Customer Prior Tx Count,0.004184575388380094
+customer_prior_avg_amount,Customer Historical Avg Amount ($),0.0034248192613846058
+customer_prior_total_value,Customer Prior Total Spend ($),0.0034017888641375295
+merchant_prev5_amt_mean,Merchant Prev-5 Mean Amount ($),0.0032827285903511707
+merchant_prev5_amt_max,Merchant Prev-5 Max Amount ($),0.003003183175410138
+geo_velocity_kmh,Implied Merchant-to-Merchant Velocity (km/h),0.0029326833932157704
+category__04,Category: grocery_pos,0.002539272340344628
+category__13,Category: travel,0.00235671112518584
+merchant_prior_total_value,Merchant Prior Total Volume ($),0.0022194496762152783
+merchant_prior_transaction_count,Merchant Prior Tx Count,0.0018742179668280526
+customer_prior_std_amount,Customer Historical Spend Std ($),0.0016879922529739575
+merchant_hours_since_last_activity,Hours Since Merchant's Last Tx,0.0013999736493255368
+category__01,Category: food_dining,0.0013142603914992569
+city_pop,Cardholder City Population,0.0013074452617201418
+distance_between_transactions_km,Distance Between Successive Merchants (km),0.0011812468520648765
+category__06,Category: home,0.001175980653084116
+transaction_day,Day of Month,0.0010438577695924527
+category__12,Category: shopping_pos,0.0010416432741350789
+customer_to_merchant_distance_km,Customer-to-Merchant Distance (km),0.0009954957637479916
+category__09,Category: misc_pos,0.000946942578305112
+transaction_month,Month of Year,0.0009038771897792664
+category__03,Category: grocery_net,0.0008839491043129333
+customer_prev5_amt_std__was_missing,Missing Flag: Customer Prev5 Amt Std,0.0007603617956079213
+category__00,Category: entertainment,0.0004997953295466667
+day_of_week_sin,Day of Week (sin cyclical),0.00048786104575041964
+category__11,Category: shopping_net,0.0004651749799475499
+customer_amt_minus_prev5_mean__was_missing,Missing Flag: Customer Amt Minus Prev5 Mean,0.00041557393984175127
+category__08,Category: misc_net,0.0003762184001834856
+customer_amount_ratio__was_missing,Missing Flag: Customer Amount Ratio,0.00035087274527374914
+category__05,Category: health_fitness,0.00033864869303961884
+category__07,Category: kids_pets,0.0003191425256639543
+day_of_week_cos,Day of Week (cos cyclical),0.00030621244458282735
+transaction_day_of_week,Day of Week,0.0002826201297701857
+category__10,Category: personal_care,0.00025483357547847183
+customer_prior_std_amount__was_missing,Missing Flag: Customer Prior Std Amount,0.00024607453551872695
+customer_amount_deviation__was_missing,Missing Flag: Customer Amount Deviation,0.00023665323693964447
+customer_prev5_amt_mean__was_missing,Missing Flag: Customer Prev5 Amt Mean,0.00021203829038701227
+distance_between_transactions_km__was_missing,Missing Flag: Distance Between Transactions Km,0.00013412987582050716
+customer_prev5_count,Customer Prev-5 Available Count,0.0001332862017357952
+customer_amt_vs_prev5_mean_ratio__was_missing,Missing Flag: Customer Amt Vs Prev5 Mean Ratio,0.00012199625504142811
+customer_prior_avg_amount__was_missing,Missing Flag: Customer Prior Avg Amount,0.00010955127234085222
+is_weekend,Weekend Transaction Flag,9.868367121998755e-05
+merchant_prev5_count,Merchant Prev-5 Available Count,9.46086733892395e-05
+geo_velocity_kmh__was_missing,Missing Flag: Geo Velocity Kmh,4.103390622385412e-05
+customer_prev5_amt_min__was_missing,Missing Flag: Customer Prev5 Amt Min,3.2348246421754756e-05
+customer_prev5_amt_max__was_missing,Missing Flag: Customer Prev5 Amt Max,2.6594847946776674e-05
+customer_hours_since_last_activity__was_missing,Missing Flag: Customer Hours Since Last Activity,2.0435103898119675e-05
+merchant_prev5_amt_std__was_missing,Missing Flag: Merchant Prev5 Amt Std,1.3779366009983675e-05
+merchant_prior_avg_amount__was_missing,Missing Flag: Merchant Prior Avg Amount,9.299365609453455e-06
+merchant_amount_ratio__was_missing,Missing Flag: Merchant Amount Ratio,6.000027474948498e-06
+merchant_prev5_amt_min__was_missing,Missing Flag: Merchant Prev5 Amt Min,5.262862324482566e-06
+merchant_amt_vs_prev5_mean_ratio__was_missing,Missing Flag: Merchant Amt Vs Prev5 Mean Ratio,3.2915857250656723e-06
+merchant_prev5_amt_mean__was_missing,Missing Flag: Merchant Prev5 Amt Mean,2.0098702695300635e-06
+merchant_prev5_amt_max__was_missing,Missing Flag: Merchant Prev5 Amt Max,2.592147552395438e-16
+merchant_amt_minus_prev5_mean__was_missing,Missing Flag: Merchant Amt Minus Prev5 Mean,1.227832658914031e-17
+merchant_prior_std_amount__was_missing,Missing Flag: Merchant Prior Std Amount,9.46250080103945e-18
+merchant_hours_since_last_activity__was_missing,Missing Flag: Merchant Hours Since Last Activity,1.3940209736926263e-18
+merchant_amount_deviation__was_missing,Missing Flag: Merchant Amount Deviation,1.5143424850582037e-19
+geo_velocity_ambiguous,Ambiguous Geo-Velocity Flag,0.0
+category__missing,Category: Missing,0.0
+category__unknown,Category: Unknown,0.0

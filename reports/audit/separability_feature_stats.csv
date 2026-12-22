@@ -1,0 +1,12 @@
+feature,legit_median,legit_p90,legit_p99,fraud_p10,fraud_median,fraud_p90,median_ratio_fraud_to_legit
+amt,47.06,133.53,487.28,11.91,397.84,1025.424,8.454
+transaction_hour,14.0,22.0,23.0,1.0,22.0,23.0,1.571
+customer_to_merchant_distance_km,78.082,112.68,131.829,35.589,77.864,112.788,0.997
+customer_amount_deviation,-24.576,64.998,402.711,-68.65,288.919,938.116,-11.756
+customer_amount_ratio,0.662,2.011,6.416,0.165,5.164,15.343,7.804
+merchant_amount_deviation,-17.212,61.373,394.519,-47.439,334.667,937.763,-19.444
+merchant_amount_ratio,0.743,1.888,6.215,0.196,5.788,12.401,7.795
+customer_prev5_amt_mean,55.872,113.404,287.394,69.936,377.8,717.368,6.762
+merchant_prev5_amt_mean,58.204,122.737,296.115,17.352,66.878,159.29,1.149
+customer_hours_since_last_activity,4.638,22.221,65.851,0.133,1.33,19.31,0.287
+merchant_hours_since_last_activity,2.899,19.129,44.574,0.439,4.27,19.324,1.473

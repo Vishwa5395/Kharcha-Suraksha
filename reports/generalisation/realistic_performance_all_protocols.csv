@@ -1,0 +1,15 @@
+evaluation,threshold,n_rows,n_fraud,fraud_rate_pct,ordinary_accuracy,balanced_accuracy,precision,recall,specificity,f1,f2,pr_auc,roc_auc,mcc,tp,fp,tn,fn,note
+Holdout: dummy_most_frequent,0.5,555719,2145,0.386,0.99614,0.5,0.0,0.0,1.0,0.0,0.0,0.0039,0.5,0.0,0,0,553574,2145,Natural prevalence (0.3860%)
+Holdout: logistic_regression_1to10,0.5,555719,2145,0.386,0.994773,0.89103,0.4081,0.7865,0.99558,0.5373,0.6634,0.6685,0.9785,0.5644,1687,2447,551127,458,Simpler linear baseline (natural prev.)
+Holdout: hist_gb_balanced (raw),0.93,555719,2145,0.386,0.9993,0.946243,0.9233,0.8928,0.999713,0.9078,0.8987,0.9593,0.9989,0.9076,1915,159,553415,230,"Original baseline (t=0.93, natural prev.)"
+Holdout: blend_with_early_detection,0.31,555719,2145,0.386,0.999314,0.945322,0.9286,0.8909,0.999734,0.9094,0.8982,0.9618,0.9991,0.9092,1911,147,553427,234,"Improved calibrated (t=0.31, natural prev.)"
+Holdout 1st Fraud vs Legit: hist_gb_balanced,0.93,553792,218,0.0394,0.999614,0.87371,0.5062,0.7477,0.999713,0.6037,0.6826,0.7076,0.9963,0.615,163,159,553415,55,218 unique compromised cards
+Holdout 1st Fraud vs Legit: blend_with_early,0.31,553792,218,0.0394,0.999641,0.880601,0.5304,0.7615,0.999734,0.6252,0.7004,0.7552,0.9959,0.6353,166,147,553427,52,218 unique compromised cards
+Holdout Burst Fraud vs Legit: hist_gb_balanced,0.93,555501,1927,0.3469,0.999399,0.954449,0.9168,0.9092,0.999713,0.913,0.9107,0.9659,0.9992,0.9127,1752,159,553415,175,Burst continuation rows
+Holdout Burst Fraud vs Legit: blend_with_early,0.31,555501,1927,0.3469,0.999408,0.952644,0.9223,0.9056,0.999734,0.9139,0.9089,0.9679,0.9994,0.9136,1745,147,553427,182,Burst continuation rows
+Holdout Cold-Start (prior<5): early_detection,0.31,80,80,100.0,0.9625,,1.0,0.9625,,0.9809,0.9698,,,0.0,77,0,0,3,Routed to early_detection_no_prev5 (check fraud rate!)
+Diagnostic 1:1 Sample: hist_gb_balanced,0.93,4290,2145,50.0,0.946154,0.946154,0.9995,0.8928,0.999534,0.9431,0.9123,0.999,0.9988,0.8974,1915,1,2144,230,"BALANCED 50/50 SAMPLE (DIAGNOSTIC ONLY, NOT NATURAL HOLDOUT)"
+Diagnostic 1:1 Sample: blend_with_early,0.31,4290,2145,50.0,0.944988,0.944988,0.999,0.8909,0.999068,0.9418,0.9106,0.9991,0.999,0.8952,1911,2,2143,234,"BALANCED 50/50 SAMPLE (DIAGNOSTIC ONLY, NOT NATURAL HOLDOUT)"
+Entity-Disjoint: customer_disjoint,0.93,240831,1515,0.6291,0.999078,0.963462,0.9262,0.9274,0.999532,0.9268,0.9272,0.9722,0.9993,0.9263,1405,112,239204,110,"cust_overlap=0.0%, merch_overlap=100.0% (reconstructed from Phase C)"
+Entity-Disjoint: merchant_disjoint,0.93,259400,1435,0.5532,0.997857,0.906755,0.8012,0.8146,0.998876,0.8079,0.8119,0.8756,0.9955,0.8068,1169,290,257675,266,"cust_overlap=100.0%, merch_overlap=0.0% (reconstructed from Phase C)"
+Entity-Disjoint: both_disjoint,0.93,47953,293,0.611,0.997685,0.87842,0.8473,0.7577,0.999161,0.8,0.7741,0.854,0.9926,0.8001,222,40,47620,71,"cust_overlap=0.0%, merch_overlap=0.0% (reconstructed from Phase C)"

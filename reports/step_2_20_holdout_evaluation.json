@@ -1,0 +1,74 @@
+{
+  "model": "hist_gb_balanced",
+  "selected_threshold": 0.93,
+  "holdout_rows": 555719,
+  "holdout_fraud": 2145,
+  "holdout_fraud_pct": 0.3859864427885316,
+  "holdout_pred_seconds": 4.62,
+  "holdout_metrics_at_optimal_threshold": {
+    "model": "hist_gb_balanced (holdout, t=0.93)",
+    "threshold": 0.93,
+    "pr_auc": 0.9592729711826619,
+    "roc_auc": 0.998896593320103,
+    "precision": 0.9233365477338477,
+    "recall": 0.8927738927738927,
+    "f1": 0.9077980564114719,
+    "f2": 0.8987234841374132,
+    "balanced_accuracy": 0.9462433341508225,
+    "mcc": 0.9075763299404601,
+    "accuracy": 0.999300005938253,
+    "fpr": 0.0002872244722476128,
+    "fnr": 0.10722610722610723,
+    "tp": 1915,
+    "fp": 159,
+    "tn": 553415,
+    "fn": 230
+  },
+  "holdout_metrics_at_050": {
+    "model": "hist_gb_balanced (holdout, t=0.50)",
+    "threshold": 0.5,
+    "pr_auc": 0.9592729711826619,
+    "roc_auc": 0.998896593320103,
+    "precision": 0.6560812956494125,
+    "recall": 0.9631701631701631,
+    "f1": 0.7805062334718549,
+    "f2": 0.8807229942876631,
+    "balanced_accuracy": 0.9806068925805402,
+    "mcc": 0.7940383885257083,
+    "accuracy": 0.9979090151677377,
+    "fpr": 0.0019563780090827965,
+    "fnr": 0.03682983682983683,
+    "tp": 2066,
+    "fp": 1083,
+    "tn": 552491,
+    "fn": 79
+  },
+  "validation_metrics_at_optimal_threshold": {
+    "threshold": 0.93,
+    "precision": 0.9390797148412184,
+    "recall": 0.9421326397919376,
+    "f1": 0.9406037000973709,
+    "f2": 0.9415204678362573,
+    "tp": 1449.0,
+    "fp": 94.0,
+    "tn": 257703.0,
+    "fn": 89.0,
+    "alerts_total": 1543.0,
+    "alert_rate_pct": 0.5949833227292884,
+    "fpr_pct": 0.03646279824823408
+  },
+  "holdout_risk_tier_distribution": {
+    "low": {
+      "count": 551870,
+      "fraud_actual": 64
+    },
+    "medium": {
+      "count": 1775,
+      "fraud_actual": 166
+    },
+    "high": {
+      "count": 2074,
+      "fraud_actual": 1915
+    }
+  }
+}

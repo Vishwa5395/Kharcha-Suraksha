@@ -1,0 +1,30 @@
+{
+  "inter_fraud_gap_train": {
+    "n_consecutive_fraud_pairs_train": 5365,
+    "p50_hours": 1.08,
+    "p75_hours": 5.85,
+    "p90_hours": 18.06,
+    "p95_hours": 20.16,
+    "p99_hours": 22.63,
+    "pct_within_24h": 99.68,
+    "pct_within_48h": 100.0,
+    "pct_within_72h": 100.0,
+    "pct_gt_7days": 0.0
+  },
+  "episode_gap_hours": 168.0,
+  "cohort_sizes": {
+    "val_total": 259335,
+    "legitimate": 257797,
+    "fraud_total": 1538,
+    "fraud_unique_customers": 159,
+    "first_observed_fraud_in_val": 159,
+    "subsequent_fraud_in_val": 1379,
+    "first_ever_fraud_global_train_plus_val": 159,
+    "first_in_episode_gap_7d": 159,
+    "subsequent_in_episode_gap_7d": 1379,
+    "cold_start_tx_prior_lt_5": 95,
+    "cold_start_fraud_prior_lt_5": 95,
+    "established_fraud_prior_ge_5": 1443,
+    "val_fraud_cards_seen_fraud_in_train": 0
+  }
+}
