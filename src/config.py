@@ -17,7 +17,7 @@ def find_project_root(start: Path | None = None) -> Path:
         candidate = candidate.parent
 
     for parent in [candidate, *candidate.parents]:
-        if (parent / "data").exists() and (parent / "reports").exists():
+        if ((parent / "configs").exists() or (parent / "data").exists()) and (parent / "reports").exists():
             return parent
     raise FileNotFoundError(
         f"Could not locate Kharcha-Suraksha project root from {start or Path(__file__)}"
